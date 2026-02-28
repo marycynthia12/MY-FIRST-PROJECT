@@ -1,22 +1,33 @@
 Git Workflow Documentation
 Project Overview
-Step-by-Step Commands and purpose
+Step-by-Step Commands and outputs
 
 1. Navigate to the projects folder 
    - Command: cd ~/projects 
-   - Purpose: Changed the current directory to projects in the home directory.  
+   - Purpose: Changed the current directory to projects in the home directory.
+   - Output: No output; terminal path updates.
 2. Initialize Git repository
    - Command: git init 
-   - Purpose: Createed a new Git repository in the current directory.  
+   - Purpose: Createed a new Git repository in the current directory.
+   - Output: Initialized empty Git repository in /home/user/projects/.git/
 3. Stage all files for commit
    - Command: git add .  
    - Purpose: Added all files to the staging area.
 4. check the current state of your Git repository.
    - Command: git status  
    - Purpose: checked what is happening in my repository right now
+   - Output: On branch master
+     no changes added to commit
+     (use "git rm --cached<file>---" to unstage)
+     new file: about-me.txt
+     new file week2/hello-copy.txt
 5. Commit files to repository  
    - Command: git commit -m "Initial commit"  
-   - Purpose: Created the first commit with a message.  
+   - Purpose: Created the first commit with a message.
+   -  Output: [master (root-commit) 4895896] Initial commit
+      2 files changed, 1 insertions(+)
+      create mode 100644 about_me.txt
+      create mode 100644 week2/hello_copy.txt
 6. Link local repository to GitHub
    - Command: git remote add origin https://github.com/marycynthia12/my-first-project.git  
    - Purpose: Connected the local repo to the remote repository.
@@ -38,6 +49,7 @@ Step-by-Step Commands and purpose
 12. Enter cloned repository 
     - Command: cd my-first-project
     - Purpose: Navigated into the cloned folder.
+    - Output: Cloning into my-first-project
 13. Create a new file goals.txt
     - Command: touch goals.txt  
     - Purpose: Created an empty text file.
